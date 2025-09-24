@@ -1,0 +1,2 @@
+# CISCO-GROUP-COMPANY-SALES-PERFORMANCE-ANALYSIS-FOR-2014
+This project presents a comprehensive dashboard that provides clear, insightful, and engaging analysis of the Cisco Group of Companies’ 2014 sales performance. It explores key performance indicators (KPIs) across multiple dimensions, revealing trends, strengths, and areas for improvement — all visualized in an intuitive and interactive format.
